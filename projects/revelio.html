@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Revelio — Daniswara</title>
+  <meta name="description" content="A Dynamic Island for GNOME: a small black notch at the top of the screen that opens into tabs for music, focus, tasks, money, calendar and system stats.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=VT323&display=swap">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../keys.js" defer></script>
+</head>
+<body>
+  <p><a href="../index.html#projects" accesskey="b">&lt;&lt; [B]ack</a></p>
+
+  <main class="box post">
+    <h1 class="sr-only">Revelio</h1>
+    <h2 aria-hidden="true">[ REVELIO ]</h2>
+    <dl>
+      <dt>Type</dt><dd>Personal project, GNOME Shell extension</dd>
+      <dt>Year</dt><dd>2026</dd>
+      <dt>Stack</dt><dd>JavaScript (GJS), GNOME Shell extension API, CSS</dd>
+      <dt>Runs on</dt><dd>GNOME 50 (Ubuntu 26.04 LTS, Fedora 44)</dd>
+      <dt>License</dt><dd>GPL-2.0-or-later</dd>
+      <dt>Links</dt><dd><a href="https://github.com/admir4ljoni/Revelio" target="_blank" rel="noopener">[Repo]</a> <a href="https://github.com/admir4ljoni/Revelio/releases/latest" target="_blank" rel="noopener">[Download]</a></dd>
+    </dl>
+
+    <h3>ABOUT</h3>
+    <p>Revelio puts a small black notch at the top of the screen. Closed, it shows the time or what's playing. Hover over it and it opens into tabs, switched from a dock along the bottom. Volume, battery, headphones and notifications pop up from it. It runs inside GNOME Shell as an extension, reacts to events instead of polling, and pauses while the screen is locked or off.</p>
+
+    <h3>FEATURES</h3>
+    <ul>
+      <li>Music: controls for any MPRIS player with a seek bar, album art and synced lyrics from LRCLIB.</li>
+      <li>Focus: a Pomodoro timer whose countdown stays on the closed island.</li>
+      <li>Tasks: a to-do list where #tag sets a category and @tomorrow 9:00 sets a deadline, with overdue alerts.</li>
+      <li>Money: a monthly budget split into cash and e-wallet, savings goals, and an Excel report export.</li>
+      <li>Today: the month's calendar with events from GNOME Calendar and Evolution.</li>
+      <li>System and Power: CPU, GPU, memory, drives, network, battery, the busiest apps and power draw per part.</li>
+      <li>Shelf, clipboard history, notification history, a teleprompter and a screen recorder shortcut.</li>
+    </ul>
+
+    <!-- Images: put files in /images. To add one, copy a <li> and a viewer <div> and give them a new number. -->
+    <h3>IMAGES</h3>
+    <ul class="images">
+      <li><button class="img-link" popovertarget="img-1">[Image #1]</button> Music tab with album art, seek bar and controls</li>
+      <li><button class="img-link" popovertarget="img-2">[Image #2]</button> Focus tab with a running Pomodoro countdown</li>
+      <li><button class="img-link" popovertarget="img-3">[Image #3]</button> Tasks tab with categories and deadlines</li>
+      <li><button class="img-link" popovertarget="img-4">[Image #4]</button> Money tab with the monthly budget</li>
+      <li><button class="img-link" popovertarget="img-5">[Image #5]</button> Today tab with the calendar and upcoming events</li>
+      <li><button class="img-link" popovertarget="img-6">[Image #6]</button> System tab with CPU, GPU, memory and network stats</li>
+    </ul>
+
+    <div id="img-1" class="viewer" popover>
+      <div class="viewer-bar">
+        <span>[ IMAGE #1 ]</span>
+        <button class="img-link" popovertarget="img-1" popovertargetaction="hide">[X] Close</button>
+      </div>
+      <img src="../images/revelio-music.png" alt="Music tab with album art, seek bar and controls, Revelio" loading="lazy">
+      <p>Music tab with album art, seek bar and controls</p>
+    </div>
+
+    <div id="img-2" class="viewer" popover>
+      <div class="viewer-bar">
+        <span>[ IMAGE #2 ]</span>
+        <button class="img-link" popovertarget="img-2" popovertargetaction="hide">[X] Close</button>
+      </div>
+      <img src="../images/revelio-focus.png" alt="Focus tab with a running Pomodoro countdown, Revelio" loading="lazy">
+      <p>Focus tab with a running Pomodoro countdown</p>
+    </div>
+
+    <div id="img-3" class="viewer" popover>
+      <div class="viewer-bar">
+        <span>[ IMAGE #3 ]</span>
+        <button class="img-link" popovertarget="img-3" popovertargetaction="hide">[X] Close</button>
+      </div>
+      <img src="../images/revelio-tasks.png" alt="Tasks tab with categories and deadlines, Revelio" loading="lazy">
+      <p>Tasks tab with categories and deadlines</p>
+    </div>
+
+    <div id="img-4" class="viewer" popover>
+      <div class="viewer-bar">
+        <span>[ IMAGE #4 ]</span>
+        <button class="img-link" popovertarget="img-4" popovertargetaction="hide">[X] Close</button>
+      </div>
+      <img src="../images/revelio-money.png" alt="Money tab with the monthly budget, Revelio" loading="lazy">
+      <p>Money tab with the monthly budget</p>
+    </div>
+
+    <div id="img-5" class="viewer" popover>
+      <div class="viewer-bar">
+        <span>[ IMAGE #5 ]</span>
+        <button class="img-link" popovertarget="img-5" popovertargetaction="hide">[X] Close</button>
+      </div>
+      <img src="../images/revelio-today.png" alt="Today tab with the calendar and upcoming events, Revelio" loading="lazy">
+      <p>Today tab with the calendar and upcoming events</p>
+    </div>
+
+    <div id="img-6" class="viewer" popover>
+      <div class="viewer-bar">
+        <span>[ IMAGE #6 ]</span>
+        <button class="img-link" popovertarget="img-6" popovertargetaction="hide">[X] Close</button>
+      </div>
+      <img src="../images/revelio-system.png" alt="System tab with CPU, GPU, memory and network stats, Revelio" loading="lazy">
+      <p>System tab with CPU, GPU, memory and network stats</p>
+    </div>
+  </main>
+
+  <!-- Prev/next stay inside projects/ and follow the order on index.html. When you add a page, update its neighbours too. -->
+  <nav class="pager" aria-label="More projects">
+    <a href="bumilogi.html" rel="prev">[&lt;] Prev: BUMILOGI</a>
+    <a href="mikroptik.html" rel="next">Next: MIKROPTIK [&gt;]</a>
+  </nav>
+
+  <footer>
+    <p class="dim">(C) 2026 Muh Rizky Daniswara Putra Utama</p>
+  </footer>
+</body>
+</html>

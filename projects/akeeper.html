@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AKeeper — Daniswara</title>
+  <meta name="description" content="An event rundown timer for timekeepers: build the agenda, run a color-coded countdown that doubles as a stage clock, and export a target-versus-actual report.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=VT323&display=swap">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../keys.js" defer></script>
+</head>
+<body>
+  <p><a href="../index.html#projects" accesskey="b">&lt;&lt; [B]ack</a></p>
+
+  <main class="box post">
+    <h1 class="sr-only">AKeeper</h1>
+    <h2 aria-hidden="true">[ AKEEPER ]</h2>
+    <dl>
+      <dt>Type</dt><dd>Personal project, web app</dd>
+      <dt>Year</dt><dd>2026</dd>
+      <dt>Stack</dt><dd>Plain HTML, CSS and JavaScript (no build step), SortableJS</dd>
+      <dt>Works</dt><dd>In any browser, offline, straight from the file</dd>
+      <dt>Links</dt><dd><a href="https://akeeper.vercel.app" target="_blank" rel="noopener">[Live]</a> <a href="https://github.com/admir4ljoni/time-keeper-project" target="_blank" rel="noopener">[Repo]</a></dd>
+    </dl>
+
+    <h3>ABOUT</h3>
+    <p>AKeeper is a rundown timer for the timekeeper of an event. Build the agenda, run each item against its target time, and show the countdown full screen as a stage clock for speakers or a projector.</p>
+
+    <h3>FEATURES</h3>
+    <ul>
+      <li>Rundown: add, edit, delete and drag to reorder agenda items, including on touch screens.</li>
+      <li>A signal panel whose color shows the state: white when ready, blue while running, yellow in the last minute, red when over time with a +mm:ss count.</li>
+      <li>Finished items turn green when on time or red when over, with the target struck through and the actual time beside it.</li>
+      <li>Start, Pause, Done and Skip controls; the timer keeps running across tab switches and page reloads.</li>
+      <li>Undo for deleting, clearing, resetting times and switching items mid-run.</li>
+      <li>A report of target versus actual time per item, with a summary and CSV export.</li>
+      <li>Keyboard shortcuts (Space to start or pause, F for full screen), automatic dark mode, and data saved in the browser.</li>
+    </ul>
+
+    <!-- Images: put files in /images. To add one, copy a <li> and a viewer <div> and give them a new number. -->
+    <h3>IMAGES</h3>
+    <ul class="images">
+      <li><button class="img-link" popovertarget="img-1">[Image #1]</button> Rundown with the timer in its last minute (dark mode)</li>
+      <li><button class="img-link" popovertarget="img-2">[Image #2]</button> Timer running over time, with finished items in green and red</li>
+      <li><button class="img-link" popovertarget="img-3">[Image #3]</button> Report of target versus actual time</li>
+    </ul>
+
+    <div id="img-1" class="viewer" popover>
+      <div class="viewer-bar">
+        <span>[ IMAGE #1 ]</span>
+        <button class="img-link" popovertarget="img-1" popovertargetaction="hide">[X] Close</button>
+      </div>
+      <img src="../images/akeeper-warning.jpg" alt="Rundown with the timer in its last minute (dark mode), AKeeper" loading="lazy">
+      <p>Rundown with the timer in its last minute (dark mode)</p>
+    </div>
+
+    <div id="img-2" class="viewer" popover>
+      <div class="viewer-bar">
+        <span>[ IMAGE #2 ]</span>
+        <button class="img-link" popovertarget="img-2" popovertargetaction="hide">[X] Close</button>
+      </div>
+      <img src="../images/akeeper-overtime.jpg" alt="Timer running over time, with finished items in green and red, AKeeper" loading="lazy">
+      <p>Timer running over time, with finished items in green and red</p>
+    </div>
+
+    <div id="img-3" class="viewer" popover>
+      <div class="viewer-bar">
+        <span>[ IMAGE #3 ]</span>
+        <button class="img-link" popovertarget="img-3" popovertargetaction="hide">[X] Close</button>
+      </div>
+      <img src="../images/akeeper-report.jpg" alt="Report of target versus actual time, AKeeper" loading="lazy">
+      <p>Report of target versus actual time</p>
+    </div>
+  </main>
+
+  <!-- Prev/next stay inside projects/ and follow the order on index.html. When you add a page, update its neighbours too. -->
+  <nav class="pager" aria-label="More projects">
+    <a href="bytesfest.html" rel="prev">[&lt;] Prev: BYTESFEST 2026</a>
+    <a href="pindaya.html" rel="next">Next: PINDAYA [&gt;]</a>
+  </nav>
+
+  <footer>
+    <p class="dim">(C) 2026 Muh Rizky Daniswara Putra Utama</p>
+  </footer>
+</body>
+</html>

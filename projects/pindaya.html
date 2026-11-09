@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pindaya — Daniswara</title>
+  <meta name="description" content="Tourism education platform for Yogyakarta culture: scan a cultural object, explore it as an interactive 3D model, and ask an AI cultural expert about it.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=VT323&display=swap">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../keys.js" defer></script>
+</head>
+<body>
+  <p><a href="../index.html#projects" accesskey="b">&lt;&lt; [B]ack</a></p>
+
+  <main class="box post">
+    <h1 class="sr-only">Pindaya</h1>
+    <h2 aria-hidden="true">[ PINDAYA ]</h2>
+    <dl>
+      <dt>Event</dt><dd><a href="../achievements/exploraition-hackathon.html">[2nd Place, ExplorAItion Mini Hackathon]</a></dd>
+      <dt>Year</dt><dd>2026</dd>
+      <dt>Type</dt><dd>Team hackathon project</dd>
+      <dt>Stack</dt><dd>Next.js, TypeScript, Tailwind CSS, Three.js (React Three Fiber), Groq API (Llama models)</dd>
+      <dt>Links</dt><dd><a href="https://pindaya.vercel.app" target="_blank" rel="noopener">[Live]</a> <a href="https://github.com/NaufalDanadyaksa/pindaya" target="_blank" rel="noopener">[Repo]</a></dd>
+    </dl>
+
+    <h3>ABOUT</h3>
+    <p>Pindaya (Pindai Budaya Yogyakarta) helps tourists learn about Yogyakarta's cultural heritage in an interactive, immersive way. It won 2nd place at the ExplorAItion Yogyakarta mini hackathon.</p>
+
+    <h3>WHAT IT DOES</h3>
+    <ul>
+      <li>Scan: upload a photo or use the camera to identify a cultural object.</li>
+      <li>Explore: browse batik, traditional weapons, clothing, artifacts and musical instruments by category.</li>
+      <li>View each object as an interactive 3D model, such as the keris, blangkon and batik parang.</li>
+      <li>Chat with an AI cultural expert about the history and meaning of each object.</li>
+      <li>Switch between English and Indonesian.</li>
+    </ul>
+
+    <!-- MY ROLE (optional): add a section describing which parts you built in the team. -->
+
+    <!-- Images: put files in /images. To add one, copy a <li> and a viewer <div> and give them a new number. -->
+    <h3>IMAGES</h3>
+    <ul class="images">
+      <li><button class="img-link" popovertarget="img-1">[Image #1]</button> Home page</li>
+      <li><button class="img-link" popovertarget="img-2">[Image #2]</button> Explore page with cultural object cards</li>
+      <li><button class="img-link" popovertarget="img-3">[Image #3]</button> Scan page for identifying a cultural object</li>
+    </ul>
+
+    <div id="img-1" class="viewer" popover>
+      <div class="viewer-bar">
+        <span>[ IMAGE #1 ]</span>
+        <button class="img-link" popovertarget="img-1" popovertargetaction="hide">[X] Close</button>
+      </div>
+      <img src="../images/pindaya-home.jpg" alt="Home page, Pindaya" loading="lazy">
+      <p>Home page</p>
+    </div>
+
+    <div id="img-2" class="viewer" popover>
+      <div class="viewer-bar">
+        <span>[ IMAGE #2 ]</span>
+        <button class="img-link" popovertarget="img-2" popovertargetaction="hide">[X] Close</button>
+      </div>
+      <img src="../images/pindaya-explore.jpg" alt="Explore page with cultural object cards, Pindaya" loading="lazy">
+      <p>Explore page with cultural object cards</p>
+    </div>
+
+    <div id="img-3" class="viewer" popover>
+      <div class="viewer-bar">
+        <span>[ IMAGE #3 ]</span>
+        <button class="img-link" popovertarget="img-3" popovertargetaction="hide">[X] Close</button>
+      </div>
+      <img src="../images/pindaya-scan.jpg" alt="Scan page for identifying a cultural object, Pindaya" loading="lazy">
+      <p>Scan page for identifying a cultural object</p>
+    </div>
+  </main>
+
+  <!-- Prev/next stay inside projects/ and follow the order on index.html. When you add a page, update its neighbours too. -->
+  <nav class="pager" aria-label="More projects">
+    <a href="akeeper.html" rel="prev">[&lt;] Prev: AKEEPER</a>
+    <span class="dim">Next [&gt;]</span>
+  </nav>
+
+  <footer>
+    <p class="dim">(C) 2026 Muh Rizky Daniswara Putra Utama</p>
+  </footer>
+</body>
+</html>

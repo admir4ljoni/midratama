@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hello World — Daniswara</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=VT323&display=swap">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../keys.js" defer></script>
+</head>
+<body>
+  <p><a href="../index.html#articles" accesskey="b">&lt;&lt; [B]ack</a></p>
+
+  <main class="box post">
+    <h1 class="sr-only">Hello World</h1>
+    <h2 aria-hidden="true">[ HELLO WORLD ]</h2>
+    <p class="dim">2026.11.06</p>
+
+    <p>Copy this file to write a new article, then add it to the Articles box on the index page.</p>
+
+    <h3>A HEADING</h3>
+    <p>Article body text goes here. You can point to a picture in the middle of a sentence, like the result shown in <button class="img-link" popovertarget="img-1">[Image #1]</button>.</p>
+
+    <div id="img-1" class="viewer" popover>
+      <div class="viewer-bar">
+        <span>[ IMAGE #1 ]</span>
+        <button class="img-link" popovertarget="img-1" popovertargetaction="hide">[X] Close</button>
+      </div>
+      <img src="../images/placeholder.png" alt="The result described in the article" loading="lazy">
+      <p>The result described in the article</p>
+    </div>
+
+<pre><code>print("code blocks look like this")</code></pre>
+  </main>
+
+  <footer>
+    <p class="dim">(C) 2026 Muh Rizky Daniswara Putra Utama</p>
+  </footer>
+</body>
+</html>

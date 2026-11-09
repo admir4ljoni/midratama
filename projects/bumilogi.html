@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BUMILOGI — Daniswara</title>
+  <meta name="description" content="Website for klik-klak, a screen-free coding toy for children aged 4–6, 3D-printed from recycled plastic, with a virtual coding board you can play in the browser.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=VT323&display=swap">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../keys.js" defer></script>
+</head>
+<body>
+  <p><a href="../index.html#projects" accesskey="b">&lt;&lt; [B]ack</a></p>
+
+  <main class="box post">
+    <h1 class="sr-only">BUMILOGI</h1>
+    <h2 aria-hidden="true">[ BUMILOGI ]</h2>
+    <dl>
+      <dt>Type</dt><dd>Campus competition research project, website</dd>
+      <dt>Year</dt><dd>2026</dd>
+      <dt>Stack</dt><dd>Next.js 16, TypeScript, Bun, PostgreSQL, Drizzle ORM, Better Auth</dd>
+      <dt>Links</dt><dd><a href="https://bumilogi.vercel.app" target="_blank" rel="noopener">[Live]</a></dd>
+    </dl>
+
+    <h3>ABOUT</h3>
+    <p>BUMILOGI makes klik-klak, a screen-free coding toy for children aged 4–6, 3D-printed from recycled plastic. Children line up arrow tiles into a program and move an animal piece across a 6×6 board to reach the star. The website is the toy's landing page and product information source, in Indonesian.</p>
+
+    <h3>FEATURES</h3>
+    <ul>
+      <li>A landing page covering how to play, the recycling process from plastic waste to filament, the editions, and teacher training.</li>
+      <li>A page for each edition (Set Rimba, Set Samudra) with buy buttons that link to the online store.</li>
+      <li>A virtual coding board: the same rules as the physical toy, with missions to solve in the browser.</li>
+      <li>An admin dashboard to edit editions and design levels on the board, with a live preview of the shortest solution.</li>
+      <li>An API for a teacher app that records children's answers and grades them on the server, for research on computational thinking.</li>
+    </ul>
+
+    <!-- Images: put files in /images. To add one, copy a <li> and a viewer <div> and give them a new number. -->
+    <h3>IMAGES</h3>
+    <ul class="images">
+      <li><button class="img-link" popovertarget="img-1">[Image #1]</button> Home page with the coding board</li>
+      <li><button class="img-link" popovertarget="img-2">[Image #2]</button> Virtual coding board</li>
+      <li><button class="img-link" popovertarget="img-3">[Image #3]</button> Set Rimba edition page</li>
+    </ul>
+
+    <div id="img-1" class="viewer" popover>
+      <div class="viewer-bar">
+        <span>[ IMAGE #1 ]</span>
+        <button class="img-link" popovertarget="img-1" popovertargetaction="hide">[X] Close</button>
+      </div>
+      <img src="../images/bumilogi-home.png" alt="Home page with the coding board, BUMILOGI" loading="lazy">
+      <p>Home page with the coding board</p>
+    </div>
+
+    <div id="img-2" class="viewer" popover>
+      <div class="viewer-bar">
+        <span>[ IMAGE #2 ]</span>
+        <button class="img-link" popovertarget="img-2" popovertargetaction="hide">[X] Close</button>
+      </div>
+      <img src="../images/bumilogi-board.png" alt="Virtual coding board, BUMILOGI" loading="lazy">
+      <p>Virtual coding board</p>
+    </div>
+
+    <div id="img-3" class="viewer" popover>
+      <div class="viewer-bar">
+        <span>[ IMAGE #3 ]</span>
+        <button class="img-link" popovertarget="img-3" popovertargetaction="hide">[X] Close</button>
+      </div>
+      <img src="../images/bumilogi-produk.png" alt="Set Rimba edition page, BUMILOGI" loading="lazy">
+      <p>Set Rimba edition page</p>
+    </div>
+  </main>
+
+  <!-- Prev/next stay inside projects/ and follow the order on index.html. When you add a page, update its neighbours too. -->
+  <nav class="pager" aria-label="More projects">
+    <span class="dim">[&lt;] Prev</span>
+    <a href="revelio.html" rel="next">Next: REVELIO [&gt;]</a>
+  </nav>
+
+  <footer>
+    <p class="dim">(C) 2026 Muh Rizky Daniswara Putra Utama</p>
+  </footer>
+</body>
+</html>
