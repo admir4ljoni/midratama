@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aero Division Programming &amp; GCS, Bengawan UV UNS — Daniswara</title>
+  <meta name="description" content="Planned fixed-wing UAV missions and geofences in Mission Planner, automated ArduPilot SITL flights with pymavlink and MAVLink 2 telemetry, and built a YOLO11 + OpenCV object-detection system.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=VT323&display=swap">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../keys.js" defer></script>
+</head>
+<body>
+  <p><a href="../index.html#organizations" accesskey="b">&lt;&lt; [B]ack</a></p>
+
+  <main class="box post">
+    <h1 class="sr-only">Aero Division Programming &amp; GCS, Bengawan UV UNS</h1>
+    <h2 aria-hidden="true">[ AERO DIVISION PROGRAMMING &amp; GCS, BENGAWAN UV UNS ]</h2>
+    <dl>
+      <dt>Org</dt><dd>Bengawan UV, Universitas Sebelas Maret</dd>
+      <dt>Division</dt><dd>Aero — Programming &amp; GCS (Ground Control Station)</dd>
+      <dt>Period</dt><dd>Nov 2026 to Dec 2026</dd>
+      <dt>Place</dt><dd>Surakarta, Central Java</dd>
+      <dt>Tools</dt><dd>ArduPilot SITL, Mission Planner, MAVLink 2, pymavlink, YOLO11, OpenCV, Roboflow</dd>
+    </dl>
+
+    <h3>ABOUT</h3>
+    <p>An internship track in the Aero Programming &amp; Ground Control Station (GCS) division of Bengawan UV at Universitas Sebelas Maret, covering fixed-wing UAV mission planning, telemetry, simulation scripting, and computer vision.</p>
+
+    <h3>WHAT I DID</h3>
+    <ul>
+      <li>Planned fixed-wing QGC WPL 110 missions in Mission Planner, including automatic takeoffs, figure-8 loiter loops, rally points, camera-triggered aerial mapping surveys (24.65 km planned route), and polygon inclusion/exclusion geofences.</li>
+      <li>Verified mission compliance and generated flight assets with custom Python and PowerShell utilities (radius checker and mission generator).</li>
+      <li>Analyzed MAVLink 2 telemetry over SiK radios (433/915 MHz), antenna fundamentals, <code>MAVx_*</code> stream rates, GCS failsafe configuration, flight logs (<code>.tlog</code> / <code>.bin</code>), and downlink bandwidth usage (450 B/s on a 57600 baud link, 7.8%).</li>
+      <li>Built and ran ArduPilot Plane SITL simulations with <code>pymavlink</code> scripts to upload and fly autonomous square and mapping missions, query live pose/attitude, and send target reposition commands.</li>
+      <li>Implemented pinhole-camera pixel-to-ground geolocation math using MAVLink attitude and altitude, and trained custom YOLO11 object-detection models via Roboflow and Google Colab.</li>
+      <li>Developed an OpenCV desk-audit detection demo for the final project (<code>laptop</code>, <code>mouse</code>, <code>charger</code>) with an ROI zone, tracking IDs, per-class counters, a debounced missing-item alert HUD, auto-saved snapshots, CSV logs, and count-over-time charts.</li>
+    </ul>
+    <!-- Images (optional): to show pictures, put files in /images and add:
+    <h3>IMAGES</h3>
+    <ul class="images">
+      <li><button class="img-link" popovertarget="img-1">[Image #1]</button> Caption</li>
+    </ul>
+    <div id="img-1" class="viewer" popover>
+      <div class="viewer-bar">
+        <span>[ IMAGE #1 ]</span>
+        <button class="img-link" popovertarget="img-1" popovertargetaction="hide">[X] Close</button>
+      </div>
+      <img src="../images/your-file.jpg" alt="Describe the picture" loading="lazy">
+      <p>Caption</p>
+    </div>
+    -->
+  </main>
+
+  <!-- Prev/next stay inside organizations/ and follow the order on index.html. When you add a page, update its neighbours too. -->
+  <nav class="pager" aria-label="More organizations">
+    <span class="dim">[&lt;] Prev</span>
+    <a href="ptik-student-association.html" rel="next">Next: STUDENT RESOURCE DEVELOPMENT STAFF, PTIK STUDENT ASSOCIATION [&gt;]</a>
+  </nav>
+
+  <footer>
+    <p class="dim">(C) 2026 Muh Rizky Daniswara Putra Utama</p>
+  </footer>
+</body>
+</html>
