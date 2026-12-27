@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Aero Division Programming &amp; GCS, Bengawan UV UNS — Daniswara</title>
-  <meta name="description" content="Planned fixed-wing UAV missions and geofences in Mission Planner, automated ArduPilot SITL flights with pymavlink and MAVLink 2 telemetry, and built a YOLO11 + OpenCV object-detection system.">
+  <meta name="description" content="Planned fixed-wing UAV missions and geofences, worked on telemetry and ArduPilot SITL automation, and built a custom object-detection system.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=VT323&display=swap">
@@ -22,20 +22,18 @@
       <dt>Division</dt><dd>Aero — Programming &amp; GCS (Ground Control Station)</dd>
       <dt>Period</dt><dd>Nov 2026 to Dec 2026</dd>
       <dt>Place</dt><dd>Surakarta, Central Java</dd>
-      <dt>Tools</dt><dd>ArduPilot SITL, Mission Planner, MAVLink 2, pymavlink, YOLO11, OpenCV, Roboflow</dd>
+      <dt>Tools</dt><dd>ArduPilot SITL, Mission Planner, MAVLink, Python, YOLO, OpenCV</dd>
     </dl>
 
     <h3>ABOUT</h3>
-    <p>An internship track in the Aero Programming &amp; Ground Control Station (GCS) division of Bengawan UV at Universitas Sebelas Maret, covering fixed-wing UAV mission planning, telemetry, simulation scripting, and computer vision.</p>
+    <p>Bengawan Unmanned Vehicle (UV) Team is a student research organization at Universitas Sebelas Maret (founded in 2016) developing autonomous UAVs and USVs for national and international competitions. Joined the Aero Programming &amp; Ground Control Station (GCS) division.</p>
 
     <h3>WHAT I DID</h3>
     <ul>
-      <li>Planned fixed-wing QGC WPL 110 missions in Mission Planner, including automatic takeoffs, figure-8 loiter loops, rally points, camera-triggered aerial mapping surveys (24.65 km planned route), and polygon inclusion/exclusion geofences.</li>
-      <li>Verified mission compliance and generated flight assets with custom Python and PowerShell utilities (radius checker and mission generator).</li>
-      <li>Analyzed MAVLink 2 telemetry over SiK radios (433/915 MHz), antenna fundamentals, <code>MAVx_*</code> stream rates, GCS failsafe configuration, flight logs (<code>.tlog</code> / <code>.bin</code>), and downlink bandwidth usage (450 B/s on a 57600 baud link, 7.8%).</li>
-      <li>Built and ran ArduPilot Plane SITL simulations with <code>pymavlink</code> scripts to upload and fly autonomous square and mapping missions, query live pose/attitude, and send target reposition commands.</li>
-      <li>Implemented pinhole-camera pixel-to-ground geolocation math using MAVLink attitude and altitude, and trained custom YOLO11 object-detection models via Roboflow and Google Colab.</li>
-      <li>Developed an OpenCV desk-audit detection demo for the final project (<code>laptop</code>, <code>mouse</code>, <code>charger</code>) with an ROI zone, tracking IDs, per-class counters, a debounced missing-item alert HUD, auto-saved snapshots, CSV logs, and count-over-time charts.</li>
+      <li>Planned and tested fixed-wing UAV missions, aerial mapping routes, and geofencing setups using Mission Planner.</li>
+      <li>Studied and configured UAV telemetry links, ground control communication protocols, and flight failsafe workflows.</li>
+      <li>Automated ArduPilot SITL flight simulations and ground control interactions using Python and MAVLink.</li>
+      <li>Trained custom computer vision models and built an OpenCV-based object detection and monitoring workflow.</li>
     </ul>
     <!-- Images (optional): to show pictures, put files in /images and add:
     <h3>IMAGES</h3>
